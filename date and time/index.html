@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Show Date & Time</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+      font-family: Arial, sans-serif;
+    }
+    button {
+      padding: 12px 24px;
+      font-size: 16px;
+      margin-top: 20px;
+      border: none;
+      border-radius: 25px; /* curved shape */
+      background-color: #9aeaee; /* orange color */
+      color: rgb(21, 20, 20);
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #9aeaee; /* darker orange on hover */
+    }
+  </style>
+</head>
+<body>
+  <h2>Date📆 & Time⏰</h2>
+  <p id="date"></p>
+  <p id="time"></p>
+  <button onclick="showDateTime()">Show me👁️</button>
+
+  <script src="index.js"></script>
+</body>
+</html>
